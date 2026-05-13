@@ -1,6 +1,6 @@
 import { motion, useScroll, useTransform, useSpring, useMotionValue, AnimatePresence } from 'framer-motion';
 import { CommandButton } from './CommandButton';
-import { ArrowUpRight, Activity, Terminal, Crosshair, Globe } from 'lucide-react';
+import { ArrowUpRight, Activity, Crosshair, Globe } from 'lucide-react';
 import { useRef, useState, useEffect, memo } from 'react';
 
 const MatrixText = ({ text, delay = 0 }: { text: string, delay?: number }) => {

@@ -1,6 +1,6 @@
 import { motion, useScroll, useTransform, useSpring, useInView, useMotionValue } from 'framer-motion';
 import { useRef, useState, useEffect, memo } from 'react';
-import { Globe, Building2, ShieldCheck, Lock, ArrowUpRight, Activity } from 'lucide-react';
+import { Globe, Building2, ShieldCheck, Lock } from 'lucide-react';
 
 const CharacterFlicker = memo(({ text, delay = 0, trigger = false, speed = 30 }: { text: string, delay?: number, trigger?: boolean, speed?: number }) => {
   const spanRef = useRef<HTMLSpanElement>(null);
@@ -81,7 +81,6 @@ const MagneticButton = memo(({ children, variant = 'primary', className = "" }: 
 const MonolithLink = memo(({ href, label }: { href: string, label: string }) => {
   const [isHovered, setIsHovered] = useState(false);
   const mouseX = useMotionValue(0);
-  const mouseY = useMotionValue(0);
   const springX = useSpring(mouseX, { stiffness: 100, damping: 25 });
 
   return (

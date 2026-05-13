@@ -1,6 +1,5 @@
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 import { useRef, useState, type ReactNode } from 'react';
-import { Terminal } from 'lucide-react';
 
 interface CommandButtonProps {
   children: ReactNode;

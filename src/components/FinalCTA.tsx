@@ -4,7 +4,7 @@ import { Button } from './Button';
 import { SpotlightCard } from './SpotlightCard';
 import { Network, Activity } from 'lucide-react';
 
-const CardHeader = memo(({ icon: Icon, nodeId, color = "accent-blue" }: { icon: any, nodeId: string, color?: string }) => (
+const CardHeader = memo(({ icon: Icon, nodeId }: { icon: any, nodeId: string }) => (
   <div className="flex items-start justify-between w-full mb-8 relative z-10 px-8 pt-8 sm:px-10 sm:pt-10">
     <div className={`w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center backdrop-blur-xl group-hover:border-accent-blue/40 transition-colors`}>
       {Icon && <Icon className={`w-6 h-6 text-white/40 group-hover:text-accent-blue transition-colors`} />}
@@ -62,7 +62,7 @@ export const FinalCTA = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-10">
         <SpotlightCard className="min-h-[500px] sm:min-h-[580px] lg:h-[650px] flex flex-col p-0 group overflow-hidden border-white/[0.05] shadow-2xl transform-gpu" glowColor="rgba(61, 123, 255, 0.2)">
-          <CardHeader icon={Activity} nodeId="NODE_F_001" color="accent-blue" />
+          <CardHeader icon={Activity} nodeId="NODE_F_001" />
           <div className="flex-1 flex flex-col items-center justify-center p-8 sm:p-12 lg:p-14 relative z-10 text-center -mt-8 sm:-mt-10">
             <h3 className="font-black mb-4 sm:mb-6 tracking-tighter uppercase heading-accent px-4 transform-gpu"
                 style={{ fontSize: 'clamp(1.5rem, 5vw, 3rem)' }}>Founders</h3>
@@ -83,7 +83,7 @@ export const FinalCTA = () => {
         </SpotlightCard>
 
         <SpotlightCard className="min-h-[500px] sm:min-h-[580px] lg:h-[650px] flex flex-col p-0 group overflow-hidden border-white/[0.05] shadow-2xl transform-gpu" glowColor="rgba(6, 182, 212, 0.2)">
-          <CardHeader icon={Network} nodeId="NODE_T_999" color="cyan-blue" />
+          <CardHeader icon={Network} nodeId="NODE_T_999" />
           <div className="flex-1 flex flex-col items-center justify-center p-8 sm:p-12 lg:p-14 relative z-10 text-center -mt-8 sm:-mt-10">
             <h3 className="font-black mb-4 sm:mb-6 tracking-tighter uppercase heading-premium px-4 transform-gpu"
                 style={{ fontSize: 'clamp(1.5rem, 5vw, 3rem)' }}>Talent</h3>

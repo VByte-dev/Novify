@@ -2,9 +2,9 @@ import { useEffect, useRef, memo, useMemo } from 'react';
 import { motion, animate, useMotionValue, useTransform, useInView } from 'framer-motion';
 import { SpotlightCard } from './SpotlightCard';
 import { Button } from './Button';
-import { ShieldCheck, Activity, Timer, Zap, BarChart3, Database } from 'lucide-react';
+import { ShieldCheck, Timer, Zap, BarChart3, Database } from 'lucide-react';
 
-const CardHeader = memo(({ icon: Icon, nodeId, color = "accent-blue" }: { icon: any, nodeId: string, color?: string }) => (
+const CardHeader = memo(({ icon: Icon, nodeId }: { icon: any, nodeId: string }) => (
   <div className="flex items-start justify-between w-full mb-10 relative z-10">
     <div className={`w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center backdrop-blur-xl group-hover:border-accent-blue/40 transition-colors`}>
       {Icon && <Icon className={`w-6 h-6 text-white/40 group-hover:text-accent-blue transition-colors`} />}
@@ -99,7 +99,7 @@ export const MetricsGrid = () => {
           </SpotlightCard>
           
           <SpotlightCard className="flex-1 min-h-[clamp(260px,35vh,320px)] group transform-gpu" glowColor="rgba(255, 255, 255, 0.08)">
-             <CardHeader icon={BarChart3} nodeId="NODE_Y_501" color="white" />
+             <CardHeader icon={BarChart3} nodeId="NODE_Y_501" />
              <MetricValue value="5:1" label="Pipeline Yield" />
           </SpotlightCard>
         </div>
@@ -108,7 +108,7 @@ export const MetricsGrid = () => {
           <SpotlightCard className="h-full min-h-[clamp(450px,60vh,672px)] mesh-gradient border-white/10 group shadow-2xl flex flex-col relative overflow-hidden transform-gpu" glowColor="rgba(6, 182, 212, 0.2)">
             <div className="absolute inset-0 scanline animate-scan opacity-20 pointer-events-none transform-gpu will-change-transform" />
             
-            <CardHeader icon={ShieldCheck} nodeId="GLOBAL_NET_00" color="cyan-blue" />
+            <CardHeader icon={ShieldCheck} nodeId="GLOBAL_NET_00" />
 
             <div className="relative flex-1 flex flex-col items-center justify-center py-8 lg:py-12">
                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -144,12 +144,12 @@ export const MetricsGrid = () => {
 
         <div className="sm:col-span-1 lg:col-span-4 flex flex-col gap-4 sm:gap-6 lg:gap-8">
           <SpotlightCard className="flex-1 min-h-[clamp(260px,35vh,320px)] group transform-gpu" glowColor="rgba(6, 182, 212, 0.15)">
-             <CardHeader icon={Timer} nodeId="NODE_L_480" color="cyan-blue" />
+             <CardHeader icon={Timer} nodeId="NODE_L_480" />
              <MetricValue value="48 hours" label="Shortlist Latency" />
           </SpotlightCard>
           
           <SpotlightCard className="flex-1 min-h-[clamp(260px,35vh,320px)] group transform-gpu" glowColor="rgba(139, 92, 246, 0.15)">
-             <CardHeader icon={Database} nodeId="NODE_R_980" color="electric-purple" />
+             <CardHeader icon={Database} nodeId="NODE_R_980" />
              <MetricValue value="98%" label="Node Retention" />
           </SpotlightCard>
         </div>

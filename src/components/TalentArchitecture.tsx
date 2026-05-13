@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform, useSpring, AnimatePresence, useInView, useMotionValue } from 'framer-motion';
+import { motion, useScroll, useTransform, useSpring, AnimatePresence, useInView } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
 import { Cpu, Network, Shield, Zap, Database, Share2, Activity } from 'lucide-react';
 
@@ -15,7 +15,6 @@ const NODE_LAYERS = [
 const CharacterFlicker = ({ text, delay = 0, trigger = false }: { text: string, delay?: number, trigger?: boolean }) => {
   const [display, setDisplay] = useState("");
   const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#@$%&";
-  const frameRef = useRef<number>(0);
 
   useEffect(() => {
     if (!trigger) return;
