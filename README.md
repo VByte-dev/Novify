@@ -47,7 +47,7 @@ The Novify interface is engineered as a tactical system. Each component is desig
 1. Clone the repository:
    ```bash
    git clone https://github.com/vbyte-dev/novify.git
-   cd novify-app
+   cd novify
    ```
 
 2. Install dependencies:
